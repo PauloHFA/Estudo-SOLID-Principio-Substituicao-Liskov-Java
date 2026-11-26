@@ -1,4 +1,4 @@
-# SOLID #3 – L: Liskov Substitution Principle (LSP)
+# 📐 Estudo-SOLID-Principio-Substituicao-Liskov-Java (LSP)
 
 > **Princípio da Substituição de Liskov**: "Se S é um subtipo de T, então objetos do tipo T podem ser substituídos por objetos do tipo S sem alterar nenhuma das propriedades desejáveis do programa." — Barbara Liskov (1987)
 
